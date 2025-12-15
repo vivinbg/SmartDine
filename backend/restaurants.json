@@ -1,0 +1,162 @@
+[
+  {
+        "name": "Sharma's Dhaba",
+        "cuisine": "North Indian",
+        "price": "Low",
+        "rating": 4.5,
+        "tags": ["cheap", "comfort", "filling", "thali"],
+        "location": "Near College"
+    },
+    {
+        "name": "Burger Junction",
+        "cuisine": "Fast Food",
+        "price": "Low",
+        "rating": 4.2,
+        "tags": ["cheesy", "quick", "budget"],
+        "location": "City Center"
+    },
+    {
+        "name": "Pizza Planet",
+        "cuisine": "Italian",
+        "price": "Medium",
+        "rating": 4.4,
+        "tags": ["cheesy", "pizza", "friends"],
+        "location": "Mall Road"
+    },
+    {
+        "name": "Rolls & Bowls",
+        "cuisine": "Street Food",
+        "price": "Low",
+        "rating": 4.1,
+        "tags": ["spicy", "quick", "wraps"],
+        "location": "Bus Stand"
+    },
+    {
+        "name": "Andhra Spice House",
+        "cuisine": "South Indian",
+        "price": "Medium",
+        "rating": 4.6,
+        "tags": ["spicy", "rice", "meals"],
+        "location": "Main Road"
+    },
+    {
+        "name": "Cafe Chillout",
+        "cuisine": "Cafe",
+        "price": "Medium",
+        "rating": 4.3,
+        "tags": ["coffee", "calm", "study"],
+        "location": "College Street"
+    },
+    {
+        "name": "Midnight Biryani",
+        "cuisine": "Biryani",
+        "price": "Medium",
+        "rating": 4.7,
+        "tags": ["biryani", "late-night", "comfort"],
+        "location": "Highway Road"
+    },
+    {
+        "name": "Tandoori Treats",
+        "cuisine": "North Indian",
+        "price": "Medium",
+        "rating": 4.4,
+        "tags": ["grill", "tandoor", "protein"],
+        "location": "Food Street"
+    },
+    {
+        "name": "Green Bowl",
+        "cuisine": "Healthy",
+        "price": "Medium",
+        "rating": 4.1,
+        "tags": ["healthy", "salads", "light"],
+        "location": "Tech Park"
+    },
+    {
+        "name": "Chinese Wok Express",
+        "cuisine": "Chinese",
+        "price": "Low",
+        "rating": 4.0,
+        "tags": ["noodles", "fried-rice", "quick"],
+        "location": "Market Area"
+    },
+    {
+        "name": "Street Momos Hub",
+        "cuisine": "Tibetan",
+        "price": "Low",
+        "rating": 4.3,
+        "tags": ["momos", "steamed", "snacks"],
+        "location": "Evening Bazaar"
+    },
+    {
+        "name": "Royal Hyderabadi",
+        "cuisine": "Biryani",
+        "price": "High",
+        "rating": 4.8,
+        "tags": ["biryani", "premium", "rich"],
+        "location": "City Center"
+    },
+    {
+        "name": "Idli & Dosa Corner",
+        "cuisine": "South Indian",
+        "price": "Low",
+        "rating": 4.5,
+        "tags": ["breakfast", "light", "veg"],
+        "location": "Temple Road"
+    },
+    {
+        "name": "Kebab Kingdom",
+        "cuisine": "Mughlai",
+        "price": "High",
+        "rating": 4.6,
+        "tags": ["kebab", "non-veg", "grill"],
+        "location": "Downtown"
+    },
+    {
+        "name": "Sweet Tooth",
+        "cuisine": "Desserts",
+        "price": "Low",
+        "rating": 4.2,
+        "tags": ["dessert", "sweet", "ice-cream"],
+        "location": "Mall Road"
+    },
+    {
+        "name": "Veggie Delight",
+        "cuisine": "Pure Veg",
+        "price": "Medium",
+        "rating": 4.1,
+        "tags": ["veg", "healthy", "family"],
+        "location": "Residential Area"
+    },
+    {
+        "name": "Pasta House",
+        "cuisine": "Italian",
+        "price": "Medium",
+        "rating": 4.3,
+        "tags": ["pasta", "creamy", "comfort"],
+        "location": "Food Court"
+    },
+    {
+        "name": "Spice Route",
+        "cuisine": "Multi-Cuisine",
+        "price": "High",
+        "rating": 4.7,
+        "tags": ["family", "variety", "dining"],
+        "location": "Star Hotel"
+    },
+    {
+        "name": "Tea & Toast",
+        "cuisine": "Cafe",
+        "price": "Low",
+        "rating": 4.0,
+        "tags": ["tea", "snacks", "relax"],
+        "location": "Bus Stop"
+    },
+    {
+        "name": "Late Night Shawarma",
+        "cuisine": "Middle Eastern",
+        "price": "Low",
+        "rating": 4.4,
+        "tags": ["shawarma", "late-night", "wrap"],
+        "location": "Night Market"
+    }
+]
